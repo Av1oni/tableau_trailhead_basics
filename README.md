@@ -10,8 +10,7 @@ https://public.tableau.com/app/profile/avion.christie/viz/HospitalAdmissionsDash
 This repository contains proof of completing two Tableau Trailhead modules and one Tableau Public visualization for the assignment.
 
 ---
-
-## ✔ Evidence of Completion
+## Screenshots
 
 ### Data Storytelling with Tableau Public  
 ![Data Storytelling](images/data_storytelling_completion.png)
